@@ -1,0 +1,11 @@
+KRINA Pretrained Model Weights License
+Copyright (c) 2026 Chih-Yang Cheng, Yi-Huan Wu, and Feng-Yin Li
+
+All pretrained weights located under `krina/models/` (trained exclusively on
+pre-2021 PDBbind complexes) are released under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Academic and non-commercial users may use these weights freely with proper
+citation of the accompanying KRINA manuscript. Commercial use requires a
+separate commercial license (contact: radiumxtitanium@smail.nchu.edu.tw).

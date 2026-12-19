@@ -1,0 +1,33 @@
+KRINA Academic Non-Commercial License (Dual-Licensed Software)
+Copyright (c) 2026 Chih-Yang Cheng, Yi-Huan Wu, and Feng-Yin Li
+Department of Chemistry, National Chung Hsing University, Taichung, Taiwan
+
+1. Academic & Non-Commercial Grant
+This software package (including precompiled KRINA-Phys and KRINA-Select binary
+extensions, CLI wrappers, and evaluation scripts) is licensed under the
+PolyForm Noncommercial License 1.0.0 (https://polyformproject.org/licenses/noncommercial/1.0.0/).
+You may download, install, and run this software free of charge strictly for
+non-commercial academic research, teaching, and peer-review verification.
+
+2. Commercial Use Restriction
+Any use by or on behalf of a for-profit organization (including pharmaceutical
+companies, biotechnology startups, contract research organizations [CROs], or
+fee-for-service virtual screening) requires a separate Commercial License.
+Reverse engineering, decompilation, or unauthorized commercial redistribution
+of the precompiled binary modules is prohibited.
+
+3. Model Weights
+Pretrained neural network weights in `krina/models/` are licensed separately
+under CC BY-NC 4.0 (see `LICENSE-WEIGHTS`).
+
+4. Third-Party Components
+The `bin/krina-engine*` executables incorporate OpenCL kernel modifications
+derived from AutoDock-Vina-GPU 2.1 (Apache License 2.0). See `NOTICE` for
+full upstream attribution and copyright notices.
+
+5. Commercial Licensing Inquiries
+For commercial licenses, on-premise enterprise Docker deployment, or custom
+virtual screening services, please contact:
+  Chih-Yang Cheng <radiumxtitanium@smail.nchu.edu.tw>
+  Yi-Huan Wu      <m1090008@rocma.edu.tw>
+  Feng-Yin Li     <feng64@nchu.edu.tw>

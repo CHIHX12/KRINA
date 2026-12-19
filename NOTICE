@@ -1,0 +1,13 @@
+THIRD-PARTY NOTICES AND ATTRIBUTIONS
+
+1. AutoDock-Vina-GPU 2.1 / AutoDock Vina 1.2.5
+   The GPU docking executables (`bin/krina-engine`, `bin/krina-engine-xl`,
+   `bin/krina-engine-xxl`) incorporate OpenCL memory-layout refactoring
+   derived from AutoDock-Vina-GPU 2.1 (Ding et al., J. Chem. Inf. Model. 2023)
+   and AutoDock Vina 1.2.5 (Eberhardt et al., J. Chem. Inf. Model. 2021),
+   licensed under the Apache License, Version 2.0:
+   http://www.apache.org/licenses/LICENSE-2.0
+
+2. Open-Source Python Dependencies
+   KRINA interoperates with PyTorch, NumPy, SciPy, RDKit, LightGBM, Meeko,
+   and Open Babel, each governed by its respective open-source license.

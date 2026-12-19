@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+tmp/
+out/
+
+# Auto-generated per-GPU OpenCL kernel caches
+bin/*.bin
